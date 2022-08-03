@@ -1,0 +1,1 @@
+Detects luminosity, can detect if light has been turned on or curtains have been opened.
