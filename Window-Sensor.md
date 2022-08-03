@@ -1,0 +1,1 @@
+Detects if window is open or closed.
